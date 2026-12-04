@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surfly × NICE CXone — Video Chat</title>
+
+    <style>
+        /* Only rule the script needs: show and hide the button and the waiting screen */
+        .hidden {
+            display: none;
+        }
+    </style>
+
+    <script>
+        // 1. Your values
+        var surflyWidgetKey = 'YOUR_SURFLY_WIDGET_KEY';
+        // Spawn URL of the Surfly_Signaler script in CXone Studio. Leave p1 to p5 empty
+        var videoSignalerURL = "https://home-YOUR_CLUSTER.nice-incontact.com/inContact/Manage/Scripts/Spawn.aspx?scriptName=Surfly_Signaler&bus_no=YOUR_BUS_NO&scriptId=YOUR_SCRIPT_ID&skill_no=YOUR_SKILL_NO&p1=&p2=&p3=&p4=&p5=&Guid=YOUR_GUID";
+
+        var workItemId = '';
+
+        // 2. Load Surfly
+        (function (s, u, r, f, l, y) {
+            s[f] = s[f] || { init: function () { s[f].q = arguments; } };
+            l = u.createElement(r); y = u.getElementsByTagName(r)[0]; l.async = 1;
+            l.src = 'https://surfly.com/surfly.js'; y.parentNode.insertBefore(l, y);
+        })(window, document, 'script', 'Surfly');
+
+        Surfly.init({
+            widget_key: surflyWidgetKey,
+            auto_restore: false,
+            session_start_confirmation: false,
+            disable_end_redirect: true,
+            require_password: false,
+            agent_can_request_control: true,
+            automated_session_recording_enabled: true,
+            new_urls_allowed: true,
+            non_hosts_can_open_tabs: true,
+        });
+
+        // 3. Tell CXone to create or end the work item that routes the session to an agent
+        function signalWorkItem(action, sessionLink) {
+            var url = new URL(videoSignalerURL);
+            url.searchParams.set('p1', action);       // 'startWorkItem' or 'endWorkItem'
+            url.searchParams.set('p2', sessionLink);  // link the agent opens to join
+            url.searchParams.set('p3', workItemId);   // same id for start and end
+            fetch(url, { mode: "no-cors" });
+        }
+
+        // 4. Start the video session, called by your own button
+        function createVideochatSession() {
+            Surfly.session({
+                block_until_agent_joins: false,
+                hide_until_agent_joins: true,
+                videochat_autostart: true,
+                start_with_fullscreen_videochat: true,
+                videochat_prompt: true,
+                start_muted: false,
+                anyone_can_deactivate_space: true,
+                videochat_framing: "cover",
+            }).on("session_created", function (session) {
+                session.startLeader(null, { name: "Agent" });
+            }).on("session_started", function (session) {
+                workItemId = Math.random().toString(36).substring(7) + "-" + Date.now();
+                signalWorkItem('startWorkItem', session.followerLink);
+
+                // Waiting screen until the agent joins, with a way to cancel
+                document.querySelector("#start-button").classList.add("hidden");
+                document.querySelector("#waiting").classList.remove("hidden");
+                document.querySelector("#cancel-button").onclick = function () {
+                    session.end();
+                };
+            }).on("session_ended", function (session) {
+                signalWorkItem('endWorkItem', session.followerLink);
+
+                document.querySelector("#waiting").classList.add("hidden");
+                document.querySelector("#start-button").classList.remove("hidden");
+            }).create();
+        }
+    </script>
+</head>
+
+<body>
+    <!-- Use any elements and styling you like, only the ids and the onclick matter -->
+    <button type="button" id="start-button" onclick="createVideochatSession()">Start Video</button>
+
+    <div id="waiting" class="hidden">
+        <p>Please wait to be connected</p>
+        <button type="button" id="cancel-button">Cancel</button>
+    </div>
+</body>
+
+</html>

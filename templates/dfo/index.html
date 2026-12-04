@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Surfly × NICE CXone — Digital Chat</title>
+
+    <!-- 1. Surfly × NICE CXone bridge (also loads Surfly) -->
+    <script src="https://nic-v3.surfly-us.com/static/js/nice-cxone-bridge.js"></script>
+
+    <!-- 2. Keep the CXone chat window visible above the co-browse session -->
+    <style>
+        .be-template {
+            z-index: 2147483549 !important;
+        }
+    </style>
+
+    <script>
+        // 3. Start Surfly first, then load the CXone chat
+        Surfly.init({
+            widget_key: "YOUR_SURFLY_WIDGET_KEY",
+            block_until_agent_joins: true
+        }, function (initResult) {
+            // Inside a co-browse session the chat is already running on the outer page
+            if (!initResult.success || Surfly.isInsideSession) return;
+
+            // 4. CXone chat loader: use the snippet from your own CXone chat channel
+            (function (n, u) {
+                ((window.CXoneDfo = n),
+                    (window[n] =
+                        window[n] ||
+                        function () {
+                            (window[n].q = window[n].q || []).push(arguments);
+                        }),
+                    (window[n].u = u),
+                    (e = document.createElement("script")),
+                    (e.type = "module"),
+                    (e.src = u + "?" + Math.round(Date.now() / 1e3 / 3600)),
+                    document.head.appendChild(e));
+            })(
+                "cxone",
+                "https://web-modules-de-na1.niceincontact.com/loader/1/loader.js", // your CXone region
+            );
+
+            cxone("init", "YOUR_CXONE_BRAND_ID");
+            cxone("chat", "init", YOUR_CXONE_BRAND_ID, "YOUR_CXONE_CHAT_CHANNEL_ID");
+
+            // 5. Required: lets the bridge read chat messages
+            cxone("chat", "setAllowedExternalMessageTypes", ["MESSAGE_SENT", "MESSAGE_RECEIVED"]);
+
+            // 6. Start the bridge. A chat message matching `trigger` starts the co-browse flow
+            SurflyNICEBridge.init({
+                trigger: /starting co-browse/i
+            });
+        });
+    </script>
+</head>
+
+<body>
+    <!-- Your page content -->
+</body>
+
+</html>

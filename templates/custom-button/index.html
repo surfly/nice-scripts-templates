@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Surfly × NICE CXone — Custom Button</title>
+
+    <!-- 1. Surfly × NICE CXone bridge (also loads Surfly) -->
+    <script src="https://nic-v3.surfly-us.com/static/js/nice-cxone-bridge.js"></script>
+
+    <!-- 2. Start Surfly -->
+    <script>
+        Surfly.init({
+            widget_key: "YOUR_SURFLY_WIDGET_KEY",
+            block_until_agent_joins: true
+        }, function (initResult) {
+            if (!initResult.success || Surfly.isInsideSession) return;
+        });
+
+        // 3. Called by your own button
+        function startSurflySession() {
+            if (typeof Surfly !== 'undefined' && Surfly.session) {
+                Surfly.session().startLeader();
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <!-- Use any element and styling you like, only the onclick matters -->
+    <button type="button" onclick="startSurflySession()">Start Co-Browse Session</button>
+</body>
+
+</html>

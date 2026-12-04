@@ -1,0 +1,1073 @@
+{
+ "scriptContent": {
+  "header": {
+   "scriptName": "cxone-dfo-test",
+   "busNo": 4599130,
+   "mediaType": 9,
+   "mediaTypeName": "digital",
+   "purposeType": "General",
+   "variableRedaction": "",
+   "nextActionId": 25,
+   "status": "Active",
+   "lastSavedIn": "cxs",
+   "divisionNo": 1,
+   "wasLayoutAlgorithmRun": true
+  },
+  "actions": {
+   "1": {
+    "actionId": 1,
+    "libraryId": "B2F794C5-0232-40E7-9830-76D573BF57D7",
+    "name": "BEGIN",
+    "version": 1,
+    "label": "Begin",
+    "dependencyOrder": "0",
+    "implType": "0",
+    "x": 732,
+    "y": 826,
+    "xws": 732,
+    "yws": 826
+   },
+   "2": {
+    "actionId": 2,
+    "libraryId": "7DA9B743-98F4-4899-A5CE-62C9CD414B5B",
+    "name": "REQAGENT_DIGITAL",
+    "version": 1,
+    "label": "Reqagent",
+    "dependencyOrder": "1",
+    "implType": "0",
+    "x": 1212,
+    "y": 826,
+    "xws": 1212,
+    "yws": 826
+   },
+   "3": {
+    "actionId": 3,
+    "libraryId": "CDDC91CC-F363-4E31-A13A-D742A81A68A3",
+    "name": "ONASSIGNMENTCHANGED_DIGITAL",
+    "version": 1,
+    "label": "OnAssignment",
+    "dependencyOrder": "2",
+    "implType": "0",
+    "x": 732,
+    "y": 986,
+    "xws": 732,
+    "yws": 986
+   },
+   "8": {
+    "actionId": 8,
+    "libraryId": "B333DA63-33C8-4297-A58A-E9546CF7F0F2",
+    "name": "SNIPPET",
+    "version": 1,
+    "label": "Assign Agent Variabes",
+    "dependencyOrder": "7",
+    "implType": "0",
+    "x": 3596,
+    "y": 938,
+    "xws": 3596,
+    "yws": 938
+   },
+   "10": {
+    "actionId": 10,
+    "libraryId": "CED6B5FD-6BE3-4BDF-B421-DB92A2474EA7",
+    "name": "CUSTOMEVENT",
+    "version": 1,
+    "label": "CustomEvent",
+    "dependencyOrder": "9",
+    "implType": "0",
+    "x": 3916,
+    "y": 966,
+    "xws": 3916,
+    "yws": 966
+   },
+   "11": {
+    "actionId": 11,
+    "libraryId": "3425C7D5-66BA-4AAE-B32C-EA3E5061191E",
+    "name": "SETSECURITYUSER",
+    "version": 1,
+    "label": "Set Security User",
+    "dependencyOrder": "0",
+    "implType": "0",
+    "x": 988,
+    "y": 986,
+    "xws": 988,
+    "yws": 986
+   },
+   "12": {
+    "actionId": 12,
+    "libraryId": "3CE5DFC9-4A58-4814-9A4B-258423D4D0D0",
+    "name": "GETPAGE",
+    "version": 1,
+    "label": "GetPage Agent Token",
+    "dependencyOrder": "24",
+    "implType": "0",
+    "x": 3127,
+    "y": 976,
+    "xws": 3127,
+    "yws": 976
+   },
+   "13": {
+    "actionId": 13,
+    "libraryId": "B333DA63-33C8-4297-A58A-E9546CF7F0F2",
+    "name": "SNIPPET",
+    "version": 1,
+    "label": "Assign Agent Variabes",
+    "dependencyOrder": "5",
+    "implType": "0",
+    "x": 2903,
+    "y": 976,
+    "xws": 2903,
+    "yws": 976
+   },
+   "14": {
+    "actionId": 14,
+    "libraryId": "22050500-6DC0-4949-AF9C-1E52975F141D",
+    "name": "CASE",
+    "version": 1,
+    "label": "Case Error Token Returned?",
+    "dependencyOrder": "6",
+    "implType": "0",
+    "x": 3335,
+    "y": 976,
+    "xws": 3335,
+    "yws": 976
+   },
+   "15": {
+    "actionId": 15,
+    "libraryId": "28BC752B-456C-4931-8506-AC24863761FA",
+    "name": "INDICATE",
+    "version": 1,
+    "label": "Indicate On Signal Co-browsing disabled",
+    "dependencyOrder": "7",
+    "implType": "0",
+    "x": 3335,
+    "y": 1152,
+    "xws": 3335,
+    "yws": 1152
+   },
+   "16": {
+    "actionId": 16,
+    "libraryId": "680738DB-1A2A-445A-BC02-5CCF127BFEC7",
+    "name": "AGENT_LIST",
+    "version": 1,
+    "label": "Agent List",
+    "dependencyOrder": "4",
+    "implType": "0",
+    "x": 2567,
+    "y": 976,
+    "xws": 2567,
+    "yws": 976
+   },
+   "17": {
+    "actionId": 17,
+    "libraryId": "6695BA9C-E1D6-4F3C-A15A-94F1400E3169",
+    "name": "IF",
+    "version": 1,
+    "label": "Count Complete",
+    "dependencyOrder": "12",
+    "implType": "0",
+    "x": 2391,
+    "y": 1200,
+    "xws": 2391,
+    "yws": 1200
+   },
+   "18": {
+    "actionId": 18,
+    "libraryId": "B333DA63-33C8-4297-A58A-E9546CF7F0F2",
+    "name": "SNIPPET",
+    "version": 1,
+    "label": "Snippet",
+    "dependencyOrder": "11",
+    "implType": "0",
+    "x": 2055,
+    "y": 1200,
+    "xws": 2055,
+    "yws": 1200
+   },
+   "19": {
+    "actionId": 19,
+    "libraryId": "B333DA63-33C8-4297-A58A-E9546CF7F0F2",
+    "name": "SNIPPET",
+    "version": 1,
+    "label": "Create Agent List",
+    "dependencyOrder": "10",
+    "implType": "0",
+    "x": 1591,
+    "y": 976,
+    "xws": 1591,
+    "yws": 976
+   },
+   "21": {
+    "actionId": 21,
+    "libraryId": "CA214E36-8357-45F5-8D4C-D6F02CE9B868",
+    "name": "SKLAGT_ASSGN_V7",
+    "version": 1,
+    "label": "Get Agents that are assigned to Skill",
+    "dependencyOrder": "16",
+    "implType": "0",
+    "x": 1255,
+    "y": 976,
+    "xws": 1255,
+    "yws": 976
+   },
+   "22": {
+    "actionId": 22,
+    "libraryId": "6695BA9C-E1D6-4F3C-A15A-94F1400E3169",
+    "name": "IF",
+    "version": 1,
+    "label": "If",
+    "dependencyOrder": "17",
+    "implType": "0",
+    "x": 2215,
+    "y": 976,
+    "xws": 2215,
+    "yws": 976
+   },
+   "24": {
+    "actionId": 24,
+    "libraryId": "6695BA9C-E1D6-4F3C-A15A-94F1400E3169",
+    "name": "IF",
+    "version": 1,
+    "label": "If",
+    "dependencyOrder": "22",
+    "implType": "0",
+    "x": 1895,
+    "y": 976,
+    "xws": 1895,
+    "yws": 976
+   }
+  },
+  "properties": {
+   "1": {
+    "0": {
+     "name": "RootFolder",
+     "value": ""
+    },
+    "1": {
+     "name": "Application",
+     "value": ""
+    },
+    "2": {
+     "name": "ParamCount",
+     "value": ""
+    },
+    "3": {
+     "name": "Parameters",
+     "value": []
+    }
+   },
+   "2": {
+    "0": {
+     "name": "Skill",
+     "value": "20947053",
+     "description": "20947053 - CxOne_Test"
+    },
+    "1": {
+     "name": "InitialPriority",
+     "value": "0"
+    },
+    "2": {
+     "name": "HighProficiency",
+     "value": "1"
+    },
+    "3": {
+     "name": "LowProficiency",
+     "value": "20"
+    },
+    "4": {
+     "name": "TargetAgent",
+     "value": ""
+    },
+    "5": {
+     "name": "RoutingAttribute",
+     "value": ""
+    }
+   },
+   "3": {
+    "0": {
+     "name": "SkillID",
+     "value": "SKLID"
+    },
+    "1": {
+     "name": "SkillName",
+     "value": "SKLNAME"
+    },
+    "2": {
+     "name": "AgentFirstName",
+     "value": "FIRST"
+    },
+    "3": {
+     "name": "AgentLastName",
+     "value": "LAST"
+    },
+    "4": {
+     "name": "UserID",
+     "value": "USERID"
+    },
+    "5": {
+     "name": "AgentID",
+     "value": "AGENTID"
+    },
+    "6": {
+     "name": "PriorAgentFirstName",
+     "value": "PRIORFIRST"
+    },
+    "7": {
+     "name": "PriorAgentLastName",
+     "value": "PRIORLAST"
+    },
+    "8": {
+     "name": "PriorUserID",
+     "value": "PRIORUSERID"
+    },
+    "9": {
+     "name": "PriorAgentID",
+     "value": "PRIORAGENTID"
+    },
+    "10": {
+     "name": "IsTransfer",
+     "value": "ISTRANSFER"
+    }
+   },
+   "8": {
+    "0": {
+     "name": "Data",
+     "value": "DYNAMIC cobrowseEvent\r\nASSIGN cobrowseEvent.url = \"https://app.surfly-us.com/embed/start/?agent_token={token}\"\r\nASSIGN cobrowseEvent.contactId= \"{Global:__contactId}\""
+    },
+    "1": {
+     "name": "MaxStringSize",
+     "value": "Limit2K"
+    }
+   },
+   "10": {
+    "0": {
+     "name": "TargetAgent",
+     "value": "{AGENTID}"
+    },
+    "1": {
+     "name": "EventName",
+     "value": "CoBrowse-Event"
+    },
+    "2": {
+     "name": "PersistInMemory",
+     "value": "True"
+    },
+    "3": {
+     "name": "Data",
+     "value": "{cobrowseEvent.asjson()}"
+    }
+   },
+   "11": {
+    "0": {
+     "name": "Agent",
+     "value": "{AGENTID}"
+    },
+    "1": {
+     "name": "TimeZone",
+     "value": "Default"
+    },
+    "2": {
+     "name": "ScriptVar",
+     "value": "SecurityUser"
+    }
+   },
+   "12": {
+    "0": {
+     "name": "URL",
+     "value": "https://nic-cxo-dev.surfly-dev.com/get_token?agentFirstName={agentFirstName}&agentEmail={agentEmail}&businessUnitId={businessUnitId}"
+    },
+    "1": {
+     "name": "Timeout",
+     "value": "30"
+    },
+    "2": {
+     "name": "MaxLength",
+     "value": "Limit8K"
+    },
+    "3": {
+     "name": "ResultVar",
+     "value": "token"
+    }
+   },
+   "13": {
+    "0": {
+     "name": "Data",
+     "value": "ASSIGN agentEmail = agents[1].Email\r\nASSIGN agentFirstName = agents[1].FirstName\r\nASSIGN agentLastName = agents[1].LastName\r\nASSIGN businessUnitId = agents[1].BusinessUnitId"
+    },
+    "1": {
+     "name": "MaxStringSize",
+     "value": "Limit2K"
+    }
+   },
+   "14": {
+    "0": {
+     "name": "Variable",
+     "value": "token"
+    }
+   },
+   "15": {
+    "0": {
+     "name": "Target",
+     "value": "Contact"
+    },
+    "1": {
+     "name": "TargetIDs",
+     "value": "{ContactID}"
+    },
+    "2": {
+     "name": "Name",
+     "value": "TestChat"
+    },
+    "3": {
+     "name": "ImageFile",
+     "value": "https://icons.incontact.com/incontact/images/indicator/computer.png"
+    },
+    "4": {
+     "name": "Tooltip",
+     "value": "Start Co-browsing"
+    },
+    "5": {
+     "name": "State",
+     "value": "On"
+    },
+    "6": {
+     "name": "ActionType",
+     "value": "SignalScript"
+    },
+    "7": {
+     "name": "ActionValue",
+     "value": "\"{ContactId}\" \"\" \"\" \"\" \"\" \"\""
+    }
+   },
+   "16": {
+    "0": {
+     "name": "SecurityUser",
+     "value": "SecurityUser"
+    },
+    "1": {
+     "name": "AgentId",
+     "value": "{__agentId}"
+    },
+    "2": {
+     "name": "ListVar",
+     "value": [
+      "Agents"
+     ]
+    }
+   },
+   "17": {
+    "0": {
+     "name": "Expression",
+     "value": "countcomplete = 1"
+    }
+   },
+   "18": {
+    "0": {
+     "name": "Data",
+     "value": "agentcheck = \"{AgentArray[counter]}\"    //assigns the next skill id in the array to the skillcheck variable for countagents action\r\n\r\nIF counter = arraycount\t\t\t\t\t// if counter numbers matches the array count count complete is assigned a value of one which will break the loop and end script with no alerts sent\r\n\t{\r\n\tcountcomplete = 1\r\n\t}\r\n\r\ncounter = counter + 1       \t\t\t // counter used to track the number of loops taken\r\n"
+    },
+    "1": {
+     "name": "MaxStringSize",
+     "value": "Limit2K"
+    }
+   },
+   "19": {
+    "0": {
+     "name": "Data",
+     "value": "IF TEST\r\n{\r\nDYNAMIC agentlist\r\n}\r\n\r\nASSIGN arraynum = 1\r\n\r\nFOREACH agentSkillAssignments IN agentlist.agentSkillAssignments //Loop pulls data from API return to create a list of agentIds\r\n\r\n{\t\r\n\t\tASSIGN AgentArray[\"{arraynum}\"] = \"{agentSkillAssignments.agentId}\"\r\n\t\tarraynum = arraynum + 1\r\n\r\n}\r\n\r\nASSIGN arraycount = AgentArray.count //gets total number of items in array\r\nASSIGN countcomplete = 0 //is used for loop when all agent checks are complete\r\nASSIGN counter = 1 // number used to track number of loops\r\nASSIGN AgentCheck = AgentArray[1] //holds the Agentid of the first item in array for countagents action\r\n"
+    },
+    "1": {
+     "name": "MaxStringSize",
+     "value": "Limit2K"
+    }
+   },
+   "21": {
+    "0": {
+     "name": "securityUser",
+     "value": "SecurityUser"
+    },
+    "1": {
+     "name": "skillId",
+     "value": "4137136"
+    },
+    "2": {
+     "name": "updatedSince",
+     "value": ""
+    },
+    "3": {
+     "name": "searchString",
+     "value": ""
+    },
+    "4": {
+     "name": "fields",
+     "value": ""
+    },
+    "5": {
+     "name": "skip",
+     "value": ""
+    },
+    "6": {
+     "name": "top",
+     "value": ""
+    },
+    "7": {
+     "name": "orderBy",
+     "value": ""
+    },
+    "8": {
+     "name": "agents",
+     "value": [
+      "agentlist"
+     ]
+    },
+    "9": {
+     "name": "errorArgList",
+     "value": [
+      "errorlist"
+     ]
+    }
+   },
+   "22": {
+    "0": {
+     "name": "Expression",
+     "value": "agentcheck = agentId"
+    }
+   },
+   "24": {
+    "0": {
+     "name": "Expression",
+     "value": "arraycount = 0"
+    }
+   }
+  },
+  "branches": {
+   "1": [
+    {
+     "to": 2,
+     "label": "",
+     "type": "default",
+     "labelDistance": null,
+     "index": 0,
+     "ports": "c,c",
+     "lineType": "straight",
+     "elbows": []
+    }
+   ],
+   "3": [
+    {
+     "to": 11,
+     "label": "",
+     "type": "default",
+     "labelDistance": null,
+     "index": 0,
+     "ports": "c,c",
+     "lineType": "straight",
+     "elbows": []
+    }
+   ],
+   "8": [
+    {
+     "to": 10,
+     "label": "",
+     "type": "default",
+     "labelDistance": null,
+     "index": 0,
+     "ports": "c,c",
+     "lineType": "straight",
+     "elbows": []
+    }
+   ],
+   "11": [
+    {
+     "to": 21,
+     "label": "",
+     "type": "default",
+     "index": 0,
+     "ports": "r,l",
+     "lineType": "straight"
+    }
+   ],
+   "12": [
+    {
+     "to": 14,
+     "label": "",
+     "type": "default",
+     "labelDistance": null,
+     "index": 0,
+     "ports": "c,c",
+     "lineType": "straight",
+     "elbows": []
+    }
+   ],
+   "13": [
+    {
+     "to": 12,
+     "label": "",
+     "type": "default",
+     "labelDistance": null,
+     "index": 0,
+     "ports": "c,c",
+     "lineType": "straight",
+     "elbows": []
+    }
+   ],
+   "14": [
+    {
+     "to": 15,
+     "label": "error_token",
+     "type": "custom",
+     "labelDistance": null,
+     "index": 0,
+     "ports": "c,c",
+     "lineType": "straight",
+     "elbows": []
+    },
+    {
+     "to": 8,
+     "label": "",
+     "type": "default",
+     "index": 0,
+     "ports": "r,l",
+     "lineType": "straight"
+    }
+   ],
+   "16": [
+    {
+     "to": 13,
+     "label": "",
+     "type": "default",
+     "labelDistance": null,
+     "index": 0,
+     "ports": "c,c",
+     "lineType": "straight",
+     "elbows": []
+    }
+   ],
+   "17": [
+    {
+     "to": 18,
+     "label": "False",
+     "type": "branch",
+     "labelDistance": null,
+     "index": 1,
+     "ports": "c,c",
+     "lineType": "straight",
+     "elbows": []
+    }
+   ],
+   "18": [
+    {
+     "to": 22,
+     "label": "",
+     "type": "default",
+     "labelDistance": null,
+     "index": 0,
+     "ports": "c,c",
+     "lineType": "straight",
+     "elbows": []
+    }
+   ],
+   "19": [
+    {
+     "to": 24,
+     "label": "",
+     "type": "default",
+     "labelDistance": null,
+     "index": 0,
+     "ports": "c,c",
+     "lineType": "straight",
+     "elbows": []
+    }
+   ],
+   "21": [
+    {
+     "to": 19,
+     "label": "Success",
+     "type": "branch",
+     "labelDistance": 0.5,
+     "index": 0,
+     "ports": "c,c",
+     "lineType": "straight",
+     "elbows": []
+    }
+   ],
+   "22": [
+    {
+     "to": 16,
+     "label": "True",
+     "type": "branch",
+     "labelDistance": null,
+     "index": 0,
+     "ports": "c,c",
+     "lineType": "straight",
+     "elbows": []
+    },
+    {
+     "to": 17,
+     "label": "False",
+     "type": "branch",
+     "labelDistance": null,
+     "index": 1,
+     "ports": "c,c",
+     "lineType": "straight",
+     "elbows": []
+    }
+   ],
+   "24": [
+    {
+     "to": 22,
+     "label": "False",
+     "type": "branch",
+     "labelDistance": 0.5,
+     "index": 1,
+     "ports": "c,c",
+     "lineType": "straight",
+     "elbows": []
+    }
+   ]
+  },
+  "isDataLoaded": true,
+  "isDataLoading": false,
+  "isDataSaving": false,
+  "isNewScript": false,
+  "isViewOnlyMode": false,
+  "isLockOverride": false,
+  "isVersionHistoryMode": false,
+  "dataLoadingProgress": {
+   "key": "reset"
+  },
+  "error": null,
+  "issues": {
+   "totalErrors": "0",
+   "totalWarnings": "6",
+   "actions": {
+    "2": {
+     "actionType": "REQAGENT_DIGITAL",
+     "errors": [],
+     "warnings": [
+      {
+       "key": "Warning! The Default branch for Reqagent is not wired up!",
+       "localizationKey": "default-branch-is-not-wired-up",
+       "interpolationValues": [
+        "Reqagent"
+       ]
+      }
+     ]
+    },
+    "10": {
+     "actionType": "CUSTOMEVENT",
+     "errors": [],
+     "warnings": [
+      {
+       "key": "Warning! The Default branch for CustomEvent is not wired up!",
+       "localizationKey": "default-branch-is-not-wired-up",
+       "interpolationValues": [
+        "CustomEvent"
+       ]
+      }
+     ]
+    },
+    "15": {
+     "actionType": "INDICATE",
+     "errors": [],
+     "warnings": [
+      {
+       "key": "Warning! The Default branch for Indicate On Signal Co-browsing disabled is not wired up!",
+       "localizationKey": "default-branch-is-not-wired-up",
+       "interpolationValues": [
+        "Indicate On Signal Co-browsing disabled"
+       ]
+      }
+     ]
+    },
+    "17": {
+     "actionType": "IF",
+     "errors": [],
+     "warnings": [
+      {
+       "key": "Warning! The True is not wired up for IF action!",
+       "localizationKey": "warning-is-not-wired-up-for-action",
+       "interpolationValues": [
+        "True",
+        "IF"
+       ]
+      }
+     ]
+    },
+    "21": {
+     "actionType": "SKLAGT_ASSGN_V7",
+     "errors": [],
+     "warnings": [
+      {
+       "key": "Warning! The Default branch for Get Agents that are assigned to Skill is not wired up!",
+       "localizationKey": "default-branch-is-not-wired-up",
+       "interpolationValues": [
+        "Get Agents that are assigned to Skill"
+       ]
+      }
+     ]
+    },
+    "24": {
+     "actionType": "IF",
+     "errors": [],
+     "warnings": [
+      {
+       "key": "Warning! The True is not wired up for IF action!",
+       "localizationKey": "warning-is-not-wired-up-for-action",
+       "interpolationValues": [
+        "True",
+        "IF"
+       ]
+      }
+     ]
+    }
+   },
+   "script": {}
+  },
+  "startTraceOptions": {
+   "skill": "",
+   "skillDescription": "",
+   "simulateInboundCall": false,
+   "phone": "",
+   "dnis": "",
+   "ani": "",
+   "simulateDateTime": false,
+   "dateTime": null,
+   "timezone": "(Business Unit Default)",
+   "parameters": []
+  },
+  "versionHistory": null,
+  "scriptVersions": {},
+  "lastVersionEdited": null,
+  "traceWindowCount": 0,
+  "variables": {
+   "agentemail": [
+    {
+     "name": "Snippet",
+     "label": "Assign Agent Variabes",
+     "shape": {
+      "type": "rectangle-editor",
+      "icon": {
+       "color": "#CCCC00",
+       "url": "#code"
+      },
+      "editorIcon": {
+       "url": "#browser"
+      },
+      "width": 128,
+      "height": 80
+     },
+     "actionId": 6
+    }
+   ],
+   "agentfirstname": [
+    {
+     "name": "Getpage",
+     "label": "GetPage Agent Token",
+     "shape": {
+      "type": "rectangle",
+      "icon": {
+       "color": "#6C717A",
+       "url": "#code-browser"
+      },
+      "width": 128,
+      "height": 32
+     },
+     "actionId": 4
+    },
+    {
+     "name": "Snippet",
+     "label": "Assign Agent Variabes",
+     "shape": {
+      "type": "rectangle-editor",
+      "icon": {
+       "color": "#CCCC00",
+       "url": "#code"
+      },
+      "editorIcon": {
+       "url": "#browser"
+      },
+      "width": 128,
+      "height": 80
+     },
+     "actionId": 6
+    }
+   ],
+   "agentid": [
+    {
+     "name": "Agent List",
+     "label": "",
+     "shape": {
+      "icon": {
+       "url": "#api-get",
+       "width": 44,
+       "height": 16
+      },
+      "type": "rectangle",
+      "width": 128,
+      "height": 32
+     },
+     "actionId": 5
+    },
+    {
+     "name": "CustomEvent",
+     "label": "",
+     "shape": {
+      "icon": {
+       "color": "#0F6099",
+       "url": "#calendar-check-02"
+      },
+      "type": "rectangle",
+      "width": 128,
+      "height": 32
+     },
+     "actionId": 9
+    },
+    {
+     "name": "CustomEvent",
+     "label": "",
+     "shape": {
+      "icon": {
+       "color": "#0F6099",
+       "url": "#calendar-check-02"
+      },
+      "type": "rectangle",
+      "width": 128,
+      "height": 32
+     },
+     "actionId": 10
+    },
+    {
+     "name": "Set Security User",
+     "label": "",
+     "shape": {
+      "type": "rectangle",
+      "icon": {
+       "color": "#813D77",
+       "url": "#shield-user",
+       "width": 44,
+       "height": 16
+      },
+      "width": 128,
+      "height": 32
+     },
+     "actionId": 11
+    }
+   ],
+   "agentlastname": [
+    {
+     "name": "Snippet",
+     "label": "Assign Agent Variabes",
+     "shape": {
+      "type": "rectangle-editor",
+      "icon": {
+       "color": "#CCCC00",
+       "url": "#code"
+      },
+      "editorIcon": {
+       "url": "#browser"
+      },
+      "width": 128,
+      "height": 80
+     },
+     "actionId": 6
+    }
+   ],
+   "businessunitid": [
+    {
+     "name": "Snippet",
+     "label": "Assign Agent Variabes",
+     "shape": {
+      "type": "rectangle-editor",
+      "icon": {
+       "color": "#CCCC00",
+       "url": "#code"
+      },
+      "editorIcon": {
+       "url": "#browser"
+      },
+      "width": 128,
+      "height": 80
+     },
+     "actionId": 6
+    }
+   ],
+   "cobrowseevent": [
+    {
+     "name": "Snippet",
+     "label": "Assign Agent Variabes",
+     "shape": {
+      "type": "rectangle-editor",
+      "icon": {
+       "color": "#CCCC00",
+       "url": "#code"
+      },
+      "editorIcon": {
+       "url": "#browser"
+      },
+      "width": 128,
+      "height": 80
+     },
+     "actionId": 8
+    }
+   ],
+   "cobrowseevent.contactid": [
+    {
+     "name": "Snippet",
+     "label": "Assign Agent Variabes",
+     "shape": {
+      "type": "rectangle-editor",
+      "icon": {
+       "color": "#CCCC00",
+       "url": "#code"
+      },
+      "editorIcon": {
+       "url": "#browser"
+      },
+      "width": 128,
+      "height": 80
+     },
+     "actionId": 8
+    }
+   ],
+   "token": [
+    {
+     "name": "Case",
+     "label": "Case Error Token Returned?",
+     "shape": {
+      "type": "pill",
+      "icon": {
+       "color": "#0F6099",
+       "url": "#dataflow-1"
+      },
+      "subTitle": {
+       "text": "{{Variable}}"
+      },
+      "width": 128,
+      "height": 32
+     },
+     "actionId": 7
+    },
+    {
+     "name": "Snippet",
+     "label": "Assign Agent Variabes",
+     "shape": {
+      "type": "rectangle-editor",
+      "icon": {
+       "color": "#CCCC00",
+       "url": "#code"
+      },
+      "editorIcon": {
+       "url": "#browser"
+      },
+      "width": 128,
+      "height": 80
+     },
+     "actionId": 8
+    }
+   ]
+  },
+  "compareScript": {},
+  "customConnectorIdentifier": null,
+  "schemaVersion": "1.0.0"
+ }
+}
